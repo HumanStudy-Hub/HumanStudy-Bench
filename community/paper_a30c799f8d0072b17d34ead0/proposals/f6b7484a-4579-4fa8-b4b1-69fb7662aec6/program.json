@@ -1,0 +1,1335 @@
+{
+  "schemaVersion": 2,
+  "id": "reza-2023-exam-eustress",
+  "title": "Exam Eustress: Designing Brief Online Interventions for Helping Students Identify Positive Aspects of Stress",
+  "intent": "reconstruct",
+  "source": {
+    "title": "Exam Eustress: Designing Brief Online Interventions for Helping Students Identify Positive Aspects of Stress",
+    "authors": "Mohi Reza, Angela Zavaleta Bernuy, Emmy Liu, Tong Li, Zhongyuan Liang, Calista Barber, Joseph Jay Williams",
+    "filename": "paper.pdf",
+    "venue": "CHI '23 (2023), Hamburg, Germany",
+    "doi": "10.1145/3544548.3581368"
+  },
+  "studies": [
+    {
+      "id": "s1",
+      "title": "Study 1: User perspectives on intervention components (interviews, n=20)",
+      "type": "empirical",
+      "description": "Semi-structured think-aloud interviews with 20 students who saw each of the six design factors separately and together."
+    },
+    {
+      "id": "s2",
+      "title": "Study 2: Large-scale randomized field experiment (n=1283)",
+      "type": "empirical",
+      "description": "Randomized field experiment in an introductory programming course; the intervention group saw the core reappraisal message plus a random combination of design factors; outcome is midterm score.",
+      "dependsOn": [
+        "s1"
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n-bg",
+      "kind": "background",
+      "title": "Background and research question",
+      "studyIds": [
+        "s1",
+        "s2"
+      ],
+      "summary": "Stress reappraisal may improve exam performance, yet the paper leaves open how to deliver it through short, voluntary, scalable online interventions.",
+      "fields": [
+        {
+          "id": "f-bg-q",
+          "label": "Research question",
+          "value": "How should brief online eustress interventions be designed (content elaboration, modality, reflection prompts), and do they improve exam performance?",
+          "origin": "reported",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-p2-intro"
+          ],
+          "studyIds": [
+            "s1",
+            "s2"
+          ]
+        }
+      ],
+      "evidenceIds": [
+        "ev-p2-intro"
+      ]
+    },
+    {
+      "id": "n-s1-part",
+      "kind": "participants",
+      "title": "Study 1 participants",
+      "studyIds": [
+        "s1"
+      ],
+      "fields": [
+        {
+          "id": "f-s1-n",
+          "label": "Sample",
+          "value": "20 students (14 women, 6 men), 18 or older, from an introductory programming course",
+          "origin": "reported",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-p5-s1-sample"
+          ],
+          "studyIds": [
+            "s1"
+          ]
+        }
+      ],
+      "evidenceIds": [
+        "ev-p5-s1-sample"
+      ]
+    },
+    {
+      "id": "n-s1-proc",
+      "kind": "procedure",
+      "title": "Study 1 procedure",
+      "studyIds": [
+        "s1"
+      ],
+      "fields": [
+        {
+          "id": "f-s1-proc",
+          "label": "Session",
+          "value": "Online video session of 45 to 60 minutes; participants viewed each component on its own page (order of D2 and D3 counterbalanced), then all components together on one page, thinking aloud.",
+          "origin": "reported",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-p5-s1-duration",
+            "ev-p5-s1-order"
+          ],
+          "studyIds": [
+            "s1"
+          ]
+        }
+      ],
+      "evidenceIds": [
+        "ev-p5-s1-duration",
+        "ev-p5-s1-order"
+      ]
+    },
+    {
+      "id": "n-s1-analysis",
+      "kind": "analysis",
+      "title": "Study 1 analysis",
+      "studyIds": [
+        "s1"
+      ],
+      "fields": [
+        {
+          "id": "f-s1-analysis",
+          "label": "Method",
+          "value": "Reflexive thematic analysis of transcripts, observation notes and recordings, inductive coding.",
+          "origin": "reported",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-p5-s1-analysis"
+          ],
+          "studyIds": [
+            "s1"
+          ]
+        }
+      ],
+      "evidenceIds": [
+        "ev-p5-s1-analysis"
+      ]
+    },
+    {
+      "id": "n-s1-result",
+      "kind": "result",
+      "title": "Study 1 findings F1 to F6",
+      "studyIds": [
+        "s1"
+      ],
+      "summary": "Six qualitative findings on the need for layered content, research framing, lists, video, and writing vs speaking.",
+      "fields": [
+        {
+          "id": "f-s1-f1",
+          "label": "F1",
+          "value": "D0 alone is not sufficient to convince users that stress can be beneficial.",
+          "origin": "reported",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-p5-f1"
+          ],
+          "studyIds": [
+            "s1"
+          ]
+        },
+        {
+          "id": "f-s1-f4",
+          "label": "F4",
+          "value": "Listed instructions (D2) may help recall during exams.",
+          "origin": "reported",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-p6-f4"
+          ],
+          "studyIds": [
+            "s1"
+          ]
+        },
+        {
+          "id": "f-s1-f5",
+          "label": "F5",
+          "value": null,
+          "origin": "reported",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-p6-f5"
+          ],
+          "studyIds": [
+            "s1"
+          ],
+          "extensions": {
+            "getFromSource": {
+              "reason": "redistribution-unverified",
+              "sources": [
+                {
+                  "url": "https://doi.org/10.1145/3544548.3581368",
+                  "sha256": null
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "evidenceIds": [
+        "ev-p5-f1",
+        "ev-p6-f4",
+        "ev-p6-f5"
+      ]
+    },
+    {
+      "id": "n-s2-part",
+      "kind": "participants",
+      "title": "Study 2 participants",
+      "studyIds": [
+        "s2"
+      ],
+      "fields": [
+        {
+          "id": "f-s2-n",
+          "label": "Enrolled",
+          "value": "1283 undergraduate students in an Introduction to Programming course, Spring 2020",
+          "origin": "reported",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-p7-sample"
+          ],
+          "studyIds": [
+            "s2"
+          ]
+        },
+        {
+          "id": "f-s2-clean",
+          "label": "Analysed after cleaning",
+          "value": 664,
+          "origin": "reported",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-p8-clean"
+          ],
+          "studyIds": [
+            "s2"
+          ]
+        },
+        {
+          "id": "f-s2-n2",
+          "label": "Count in the delivery text",
+          "value": "1284 delivered, 1014 clicked, 931 completed, 839 after exclusions, 664 analysed",
+          "origin": "reported",
+          "state": "check",
+          "evidenceIds": [
+            "ev-p8-deliv"
+          ],
+          "studyIds": [
+            "s2"
+          ],
+          "extensions": {
+            "note": "The paper gives 1283 enrolled in 5.1.1 and 1284 delivered in 5.1.3. The counts are kept as printed."
+          }
+        }
+      ],
+      "evidenceIds": [
+        "ev-p8-deliv"
+      ]
+    },
+    {
+      "id": "n-s2-design",
+      "kind": "design",
+      "title": "Study 2 design",
+      "studyIds": [
+        "s2"
+      ],
+      "summary": "Randomized two-group design, 2:1 treatment to control, automatic and dual-anonymous assignment.",
+      "fields": [
+        {
+          "id": "f-s2-rand",
+          "label": "Assignment",
+          "value": "Random assignment to control or intervention group; 2:1 split",
+          "origin": "reported",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-p7-random",
+            "ev-p7-split",
+            "ev-p7-anon"
+          ],
+          "studyIds": [
+            "s2"
+          ]
+        }
+      ],
+      "evidenceIds": [
+        "ev-p7-random",
+        "ev-p7-split",
+        "ev-p7-anon"
+      ],
+      "conditionIds": [
+        "c-control",
+        "c-intervention"
+      ]
+    },
+    {
+      "id": "c-control",
+      "kind": "condition",
+      "title": "Control group",
+      "studyIds": [
+        "s2"
+      ],
+      "summary": "Did not receive the intervention.",
+      "fields": [],
+      "evidenceIds": [
+        "ev-p7-random"
+      ]
+    },
+    {
+      "id": "c-intervention",
+      "kind": "condition",
+      "title": "Intervention group",
+      "studyIds": [
+        "s2"
+      ],
+      "summary": "Received core message D0 plus a random combination of design factors D1 to D6.",
+      "fields": [],
+      "evidenceIds": [
+        "ev-p7-random"
+      ]
+    },
+    {
+      "id": "n-s2-material",
+      "kind": "material",
+      "title": "Study 2 intervention content",
+      "studyIds": [
+        "s2"
+      ],
+      "fields": [
+        {
+          "id": "f-s2-d0",
+          "label": "D0 core message",
+          "value": null,
+          "origin": "verbatim",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-p1-d0"
+          ],
+          "studyIds": [
+            "s2"
+          ],
+          "extensions": {
+            "getFromSource": {
+              "reason": "redistribution-unverified",
+              "sources": [
+                {
+                  "url": "https://doi.org/10.1145/3544548.3581368",
+                  "sha256": null
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "f-s2-d1",
+          "label": "D1 explanatory text",
+          "value": null,
+          "origin": "verbatim",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-p4-d1"
+          ],
+          "studyIds": [
+            "s2"
+          ],
+          "extensions": {
+            "note": "Printed on page 4 under D1. The paragraph starts in the bottom of the left column and continues at the top of the right column. Wording is kept as printed, including 'stress doesn't'.",
+            "getFromSource": {
+              "reason": "redistribution-unverified",
+              "sources": [
+                {
+                  "url": "https://doi.org/10.1145/3544548.3581368",
+                  "sha256": null
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "f-s2-d3",
+          "label": "D3 instructional video",
+          "value": null,
+          "origin": "unknown",
+          "state": "missing",
+          "evidenceIds": [
+            "ev-p6-d3"
+          ],
+          "studyIds": [
+            "s2"
+          ],
+          "derivation": "The paper reports a lecturer delivering the D2 guidance on camera. The recording itself is not in the project, so its visuals, duration and delivery are unknown; its spoken content matches the D2 text above.",
+          "extensions": {
+            "gapReason": "source_unavailable",
+            "spokenContent": "D2 text"
+          }
+        },
+        {
+          "id": "f-s2-d5",
+          "label": "D5 self-explanation prompt",
+          "value": null,
+          "origin": "verbatim",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-p5-d5"
+          ],
+          "studyIds": [
+            "s2"
+          ],
+          "extensions": {
+            "getFromSource": {
+              "reason": "redistribution-unverified",
+              "sources": [
+                {
+                  "url": "https://doi.org/10.1145/3544548.3581368",
+                  "sha256": null
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "f-s2-d6",
+          "label": "D6 self-note prompt",
+          "value": null,
+          "origin": "verbatim",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-p5-d6"
+          ],
+          "studyIds": [
+            "s2"
+          ],
+          "extensions": {
+            "getFromSource": {
+              "reason": "redistribution-unverified",
+              "sources": [
+                {
+                  "url": "https://doi.org/10.1145/3544548.3581368",
+                  "sha256": null
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "f-s2-d2",
+          "label": "D2 listed instructions",
+          "value": null,
+          "origin": "verbatim",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-p4-d2",
+            "ev-p4-d2-last"
+          ],
+          "studyIds": [
+            "s2"
+          ],
+          "extensions": {
+            "note": "Printed on page 4, right column, inside one pair of quotation marks: four paragraphs. The last paragraph ends before the body text 'In light of prior studies...' and the D3 heading. Checked by the researcher against the rendered page 4 image. Page 6 confirms the video read the D2 instructions, and F4 on page 6 refers to the numbered points (1), (2), (3).",
+            "getFromSource": {
+              "reason": "redistribution-unverified",
+              "sources": [
+                {
+                  "url": "https://doi.org/10.1145/3544548.3581368",
+                  "sha256": null
+                },
+                {
+                  "url": "https://doi.org/10.1145/3544548.3581368",
+                  "sha256": "478f5d86ac5e793ae9d913def028f67b7e339f3fda9cf8a3741f89341fbb2d57"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "f-s2-d4",
+          "label": "D4 citation text",
+          "value": null,
+          "origin": "verbatim",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-p4-d4"
+          ],
+          "studyIds": [
+            "s2"
+          ],
+          "extensions": {
+            "getFromSource": {
+              "reason": "redistribution-unverified",
+              "sources": [
+                {
+                  "url": "https://doi.org/10.1145/3544548.3581368",
+                  "sha256": null
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "evidenceIds": [
+        "ev-p4-d2",
+        "ev-p4-d2-last"
+      ]
+    },
+    {
+      "id": "n-s2-proc",
+      "kind": "procedure",
+      "title": "Study 2 procedure",
+      "studyIds": [
+        "s2"
+      ],
+      "fields": [
+        {
+          "id": "f-s2-deploy",
+          "label": "Delivery",
+          "value": "Optional online course activity, given in week four, about 10 days before the exam; one of five graded activities; worth 2% of the final mark.",
+          "origin": "reported",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-p7-deploy"
+          ],
+          "studyIds": [
+            "s2"
+          ]
+        },
+        {
+          "id": "f-s2-late",
+          "label": "Late completers",
+          "value": "175 students who finished after the midterm were excluded from the analysis.",
+          "origin": "reported",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-p8-late"
+          ],
+          "studyIds": [
+            "s2"
+          ]
+        }
+      ],
+      "evidenceIds": [
+        "ev-p7-deploy",
+        "ev-p8-late"
+      ]
+    },
+    {
+      "id": "n-s2-var",
+      "kind": "variable",
+      "title": "Study 2 variables",
+      "studyIds": [
+        "s2"
+      ],
+      "fields": [
+        {
+          "id": "f-s2-dv",
+          "label": "Outcome",
+          "value": "Midterm score in a programming course (the final exam was cancelled due to COVID-19; the midterm was the only post-test).",
+          "origin": "reported",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-p11-midterm"
+          ],
+          "studyIds": [
+            "s2"
+          ]
+        },
+        {
+          "id": "f-s2-dv-items",
+          "label": "Midterm exam content",
+          "value": null,
+          "origin": "unknown",
+          "state": "missing",
+          "evidenceIds": [
+            "ev-p11-midterm"
+          ],
+          "studyIds": [
+            "s2"
+          ],
+          "extensions": {
+            "gapReason": "source_unavailable"
+          },
+          "derivation": "The midterm questions and their scoring are not printed in the paper. Without them, the outcome cannot be reproduced by an AI participant."
+        }
+      ],
+      "evidenceIds": [
+        "ev-p11-midterm"
+      ]
+    },
+    {
+      "id": "n-s2-analysis",
+      "kind": "analysis",
+      "title": "Study 2 analysis",
+      "studyIds": [
+        "s2"
+      ],
+      "fields": [
+        {
+          "id": "f-s2-tt",
+          "label": "Main test",
+          "value": "One-sided independent samples t-test on midterm scores, treatment vs control",
+          "origin": "reported",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-p8-ttest"
+          ],
+          "studyIds": [
+            "s2"
+          ]
+        },
+        {
+          "id": "f-s2-reg",
+          "label": "Design-factor regression",
+          "value": "Linear regression of midterm score on D1 to D6, intervention group only",
+          "origin": "reported",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-p10-table3"
+          ],
+          "studyIds": [
+            "s2"
+          ]
+        }
+      ],
+      "evidenceIds": [
+        "ev-p8-ttest",
+        "ev-p8-reg"
+      ]
+    },
+    {
+      "id": "n-s2-result",
+      "kind": "result",
+      "title": "Study 2 main results",
+      "studyIds": [
+        "s2"
+      ],
+      "summary": "Intervention improved midterm scores by 3.84% (p = 0.003, d = 0.252). Effect significant for first-year students (4.54, p = 0.022) but not upper-year students (1.21, p = 0.27). No significant gender difference.",
+      "fields": [
+        {
+          "id": "f-s2-main",
+          "label": "All students",
+          "value": "Intervention group 79.72 vs control 75.88; effect 3.84, p = 0.003, Cohen's d 0.252",
+          "origin": "reported",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-p8-main"
+          ],
+          "studyIds": [
+            "s2"
+          ],
+          "extensions": {
+            "effectRefs": []
+          }
+        },
+        {
+          "id": "f-s2-fy",
+          "label": "First-year students",
+          "value": "Effect 4.54, d 0.283, p = 0.022",
+          "origin": "reported",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-p9-table1"
+          ],
+          "studyIds": [
+            "s2"
+          ]
+        },
+        {
+          "id": "f-s2-d4",
+          "label": "D4 citation link effect",
+          "value": "-3.27 points, p = 0.015 (the only significant design factor)",
+          "origin": "reported",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-p10-table3"
+          ],
+          "studyIds": [
+            "s2"
+          ],
+          "extensions": {
+            "effectRefs": []
+          }
+        }
+      ],
+      "evidenceIds": [
+        "ev-p8-main",
+        "ev-p9-table1",
+        "ev-p10-table3",
+        "ev-p8-reg"
+      ]
+    },
+    {
+      "id": "n-s2-finding",
+      "kind": "finding",
+      "title": "Study 2 conclusions",
+      "studyIds": [
+        "s2"
+      ],
+      "summary": "The authors conclude that the intervention had a positive, significant effect on test performance, and caution against including the citation link.",
+      "fields": [
+        {
+          "id": "f-s2-concl",
+          "label": "Authors' conclusion",
+          "value": "The intervention had a positive and statistically significant effect on test performance; the authors caution against including the reference link.",
+          "origin": "reported",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-p8-concl"
+          ],
+          "studyIds": [
+            "s2"
+          ]
+        }
+      ],
+      "evidenceIds": [
+        "ev-p8-concl"
+      ]
+    },
+    {
+      "id": "n-s2-limit",
+      "kind": "limitation",
+      "title": "Study 2 limitations",
+      "studyIds": [
+        "s2"
+      ],
+      "summary": "Only a midterm post-test; a web-page setting with implementation issues; video effects not isolated; the link effect is post hoc.",
+      "fields": [
+        {
+          "id": "f-s2-limit",
+          "label": "Authors' limitations",
+          "value": "Only midterm scores were available as a post-test; the intervention ran on a web page in a field setting with implementation issues; the effects of the video and the link were not isolated.",
+          "origin": "reported",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-p11-limit"
+          ],
+          "studyIds": [
+            "s2"
+          ]
+        }
+      ],
+      "evidenceIds": [
+        "ev-p11-limit"
+      ]
+    },
+    {
+      "id": "n-hyp",
+      "kind": "hypothesis",
+      "title": "Hypotheses",
+      "studyIds": [
+        "s1",
+        "s2"
+      ],
+      "fields": [
+        {
+          "id": "f-hyp",
+          "label": "A priori hypothesis",
+          "value": null,
+          "origin": "unknown",
+          "state": "missing",
+          "evidenceIds": [
+            "ev-p2-intro"
+          ],
+          "studyIds": [
+            "s2"
+          ],
+          "extensions": {
+            "gapReason": "not_reported",
+            "checked": "Read the Introduction and Related Work (pages 1 to 3). The paper frames the work as an exploration of design factors and does not state a directional hypothesis."
+          }
+        }
+      ],
+      "evidenceIds": [
+        "ev-p2-intro"
+      ]
+    },
+    {
+      "id": "n-s2-rand",
+      "kind": "design",
+      "title": "Study 2 design factor combinations",
+      "studyIds": [
+        "s2"
+      ],
+      "fields": [
+        {
+          "id": "f-s2-combo",
+          "label": "Random combination of D1 to D6",
+          "value": null,
+          "origin": "unknown",
+          "state": "missing",
+          "evidenceIds": [
+            "ev-p7-random"
+          ],
+          "studyIds": [
+            "s2"
+          ],
+          "extensions": {
+            "gapReason": "source_unavailable"
+          },
+          "derivation": "The intervention group received the core message plus some arbitrary set of one or more factors. The paper gives no per-factor probability and does not describe how a set was selected."
+        }
+      ],
+      "evidenceIds": [
+        "ev-p7-random"
+      ]
+    },
+    {
+      "id": "n-s2-layout",
+      "kind": "material",
+      "title": "Study 2 page layout when factors combine",
+      "studyIds": [
+        "s2"
+      ],
+      "fields": [
+        {
+          "id": "f-s2-layout",
+          "label": "Layout",
+          "value": null,
+          "origin": "unknown",
+          "state": "missing",
+          "evidenceIds": [
+            "ev-p2-layout"
+          ],
+          "studyIds": [
+            "s2"
+          ],
+          "extensions": {
+            "gapReason": "source_unavailable"
+          },
+          "derivation": "Figure 1 is a schematic of the design space only. The paper does not describe how the factors were arranged on the page."
+        }
+      ],
+      "evidenceIds": [
+        "ev-p2-layout"
+      ]
+    },
+    {
+      "id": "n-s2-design-note",
+      "kind": "design",
+      "title": "Printed inconsistency in the design factor text",
+      "studyIds": [
+        "s2"
+      ],
+      "fields": [
+        {
+          "id": "f-s2-d3-typo",
+          "label": "D3 text refers to D3 where D2 is meant",
+          "value": null,
+          "origin": "reported",
+          "state": "check",
+          "evidenceIds": [
+            "ev-p6-d3"
+          ],
+          "studyIds": [
+            "s2"
+          ],
+          "extensions": {
+            "note": "Likely a printing error in the paper. Kept as printed in the research document.",
+            "getFromSource": {
+              "reason": "redistribution-unverified",
+              "sources": [
+                {
+                  "url": "https://doi.org/10.1145/3544548.3581368",
+                  "sha256": null
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "evidenceIds": [
+        "ev-p6-d3"
+      ]
+    }
+  ],
+  "steps": [],
+  "relations": [],
+  "evidence": [
+    {
+      "id": "ev-p1-title",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 1
+      }
+    },
+    {
+      "id": "ev-p1-d0",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 1
+      }
+    },
+    {
+      "id": "ev-p2-intro",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 2
+      }
+    },
+    {
+      "id": "ev-p4-d1",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 4
+      }
+    },
+    {
+      "id": "ev-p4-d3",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 4
+      }
+    },
+    {
+      "id": "ev-p5-d5",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 5
+      }
+    },
+    {
+      "id": "ev-p5-d6",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 5
+      }
+    },
+    {
+      "id": "ev-p5-s1-sample",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 5
+      }
+    },
+    {
+      "id": "ev-p5-s1-duration",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 5
+      }
+    },
+    {
+      "id": "ev-p5-s1-order",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 5
+      }
+    },
+    {
+      "id": "ev-p5-s1-analysis",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 5
+      }
+    },
+    {
+      "id": "ev-p5-f1",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 5
+      }
+    },
+    {
+      "id": "ev-p6-f4",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 6
+      }
+    },
+    {
+      "id": "ev-p6-f5",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 6
+      }
+    },
+    {
+      "id": "ev-p7-sample",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 7
+      }
+    },
+    {
+      "id": "ev-p7-random",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 7
+      }
+    },
+    {
+      "id": "ev-p7-split",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 7
+      }
+    },
+    {
+      "id": "ev-p7-anon",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 7
+      }
+    },
+    {
+      "id": "ev-p7-deploy",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 7
+      }
+    },
+    {
+      "id": "ev-p8-late",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 8
+      }
+    },
+    {
+      "id": "ev-p8-clean",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 8
+      }
+    },
+    {
+      "id": "ev-p8-ttest",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 8
+      }
+    },
+    {
+      "id": "ev-p8-main",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 8
+      }
+    },
+    {
+      "id": "ev-p8-concl",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 8
+      }
+    },
+    {
+      "id": "ev-p9-table1",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 9
+      }
+    },
+    {
+      "id": "ev-p8-reg",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 8
+      }
+    },
+    {
+      "id": "ev-p10-table3",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 10
+      }
+    },
+    {
+      "id": "ev-p11-midterm",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 11
+      }
+    },
+    {
+      "id": "ev-p11-limit",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 11
+      }
+    },
+    {
+      "id": "ev-p4-d2",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 4
+      }
+    },
+    {
+      "id": "ev-p4-d4",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 4
+      }
+    },
+    {
+      "id": "ev-p6-d3",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 6
+      }
+    },
+    {
+      "id": "ev-p2-layout",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 1
+      }
+    },
+    {
+      "id": "ev-p8-deliv",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 8
+      }
+    },
+    {
+      "id": "ev-p4-d2-last",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 4
+      },
+      "sourceSha256": "478f5d86ac5e793ae9d913def028f67b7e339f3fda9cf8a3741f89341fbb2d57"
+    }
+  ],
+  "issues": [
+    {
+      "id": "i-d3-video",
+      "title": "D3 video file is not in the project",
+      "severity": "blocking",
+      "reason": "On page 6 the paper describes the D2 guidance being delivered by a presenter on camera. That recording is not in the project, so its visuals and delivery are unknown. Its spoken content is the D2 text printed in the material.",
+      "impact": "The intervention arm can only be replayed with the D2 text, not the video that participants watched.",
+      "suggestedAction": "Ask the authors for the video file, or confirm that the D2 text is an acceptable stand-in and label it as a change.",
+      "fieldId": "f-s2-d3",
+      "nodeId": "n-s2-material",
+      "studyId": "s2",
+      "evidenceIds": [
+        "ev-p6-d3"
+      ]
+    },
+    {
+      "id": "i-d1-full",
+      "title": "D1 paragraph ending checked (resolved)",
+      "severity": "check",
+      "reason": "Resolved. The researcher checked page 4 against the rendered image: D1 is complete and ends with 'could be helping you do well.' The text is recorded in the material node.",
+      "impact": "None. Kept for the audit trail.",
+      "suggestedAction": "No action needed.",
+      "fieldId": "f-s2-d1",
+      "nodeId": "n-s2-material",
+      "studyId": "s2",
+      "evidenceIds": [
+        "ev-p4-d1"
+      ]
+    },
+    {
+      "id": "i-hyp",
+      "title": "No a priori hypothesis reported",
+      "severity": "check",
+      "reason": "The paper frames the study as exploratory and does not state a hypothesis.",
+      "impact": "None for the replay; the research document shows this as a gap.",
+      "suggestedAction": "Confirm with the researcher whether a hypothesis should be recorded.",
+      "fieldId": "f-hyp",
+      "nodeId": "n-hyp",
+      "evidenceIds": []
+    },
+    {
+      "id": "i-data",
+      "title": "Participant-level data and analysis code not in project",
+      "severity": "check",
+      "reason": "Only the aggregated results in the paper are available.",
+      "impact": "Replay results cannot be checked against individual data.",
+      "suggestedAction": "Look for public materials for this paper if an experiment is requested.",
+      "studyId": "s2",
+      "evidenceIds": []
+    },
+    {
+      "id": "i-outcome",
+      "title": "Outcome measure (midterm exam) cannot be simulated",
+      "severity": "blocking",
+      "reason": "The outcome is the programming course midterm score. The midterm questions and their scoring are not in the paper or the project, so an AI participant has no exam to take.",
+      "impact": "Study 2 cannot be replayed as the paper measured it, for either the control or intervention arm.",
+      "suggestedAction": "Ask the authors for the midterm questions or a description of their content, or agree with the researcher on a different outcome (for example a stress-mindset scale) and label it as a change from the paper.",
+      "studyId": "s2",
+      "nodeId": "n-s2-var",
+      "fieldId": "f-s2-dv-items",
+      "evidenceIds": [
+        "ev-p11-midterm"
+      ]
+    },
+    {
+      "id": "i-combo",
+      "title": "Random rule for combining D1 to D6 is not reported",
+      "severity": "decision",
+      "reason": "The paper says the intervention group saw an arbitrary combination of one or more factors, but does not explain how each factor was selected or how likely each one was.",
+      "impact": "The replay cannot reproduce how often each combination appears.",
+      "suggestedAction": "Ask the authors for the assignment rule, or agree with the researcher on a rule labelled as a design choice.",
+      "fieldId": "f-s2-combo",
+      "nodeId": "n-s2-rand",
+      "studyId": "s2",
+      "evidenceIds": [
+        "ev-p7-random"
+      ]
+    },
+    {
+      "id": "i-layout",
+      "title": "Page layout when factors combine is not described",
+      "severity": "check",
+      "reason": "Figure 1 is a schematic of the design space. The paper does not describe the on-screen arrangement of combined factors.",
+      "impact": "The screen layout of multi-factor arms cannot be reproduced exactly.",
+      "suggestedAction": "Ask the authors for screenshots of the combined pages, or label a layout as a reconstruction.",
+      "fieldId": "f-s2-layout",
+      "nodeId": "n-s2-layout",
+      "studyId": "s2",
+      "evidenceIds": [
+        "ev-p2-layout"
+      ]
+    },
+    {
+      "id": "i-platform",
+      "title": "Study-platform pages and other course activity items are not in the project",
+      "severity": "blocking",
+      "reason": "The intervention ran inside a graded course activity with other parts. Neither the platform pages nor the other items are printed.",
+      "impact": "The participant's full screen sequence cannot be replayed.",
+      "suggestedAction": "Ask the authors for screenshots or screen text of the activity.",
+      "studyId": "s2",
+      "evidenceIds": [
+        "ev-p7-deploy"
+      ]
+    },
+    {
+      "id": "i-n-1283-1284",
+      "title": "Sample count is given as 1283 and as 1284",
+      "severity": "check",
+      "reason": "Section 5.1.1 says the intervention was deployed to 1283 students; 5.1.3 says it was delivered to 1284 participants. The paper does not explain the one-person difference.",
+      "impact": "Minor; the analysed sample (664) is the same in both places.",
+      "suggestedAction": "Record both figures as printed and ask the authors if needed.",
+      "studyId": "s2",
+      "evidenceIds": [
+        "ev-p8-deliv"
+      ]
+    }
+  ],
+  "extensions": {
+    "scholarly": {
+      "profile": "scholarly-v1",
+      "status": "draft",
+      "studyArms": {
+        "s1": [
+          "study1"
+        ],
+        "s2": [
+          "study2_control",
+          "study2_intervention"
+        ]
+      }
+    },
+    "communityExport": {
+      "scope": "program-only",
+      "sources": [],
+      "withheldEvidenceQuotes": {
+        "ids": [
+          "ev-p1-title",
+          "ev-p1-d0",
+          "ev-p2-intro",
+          "ev-p4-d1",
+          "ev-p4-d3",
+          "ev-p5-d5",
+          "ev-p5-d6",
+          "ev-p5-s1-sample",
+          "ev-p5-s1-duration",
+          "ev-p5-s1-order",
+          "ev-p5-s1-analysis",
+          "ev-p5-f1",
+          "ev-p6-f4",
+          "ev-p6-f5",
+          "ev-p7-sample",
+          "ev-p7-random",
+          "ev-p7-split",
+          "ev-p7-anon",
+          "ev-p7-deploy",
+          "ev-p8-late",
+          "ev-p8-clean",
+          "ev-p8-ttest",
+          "ev-p8-main",
+          "ev-p8-concl",
+          "ev-p9-table1",
+          "ev-p8-reg",
+          "ev-p10-table3",
+          "ev-p11-midterm",
+          "ev-p11-limit",
+          "ev-p4-d2",
+          "ev-p4-d4",
+          "ev-p6-d3",
+          "ev-p2-layout",
+          "ev-p8-deliv",
+          "ev-p4-d2-last"
+        ],
+        "reason": "redistribution-unverified"
+      }
+    }
+  }
+}
