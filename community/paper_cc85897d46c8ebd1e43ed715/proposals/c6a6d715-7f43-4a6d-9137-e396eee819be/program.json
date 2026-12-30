@@ -1,0 +1,707 @@
+{
+  "schemaVersion": 2,
+  "id": "song-2026-tailored-behavior-change-messaging",
+  "title": "Tailored Behavior-Change Messaging for Physical Activity: Integrating Contextual Bandits and Large Language Models",
+  "intent": "reconstruct",
+  "source": {
+    "title": "Tailored Behavior-Change Messaging for Physical Activity: Integrating Contextual Bandits and Large Language Models",
+    "authors": "Haochen Song, Dominik Hofer, Rania Islambouli, Laura Hawkins, Ananya Bhattacharjee, Zahra Hassanzadeh, Jan Smeddinck, Meredith Franklin, and Joseph Jay Williams",
+    "filename": "paper.pdf",
+    "venue": "Proceedings of the 32nd SIGKDD Conference on Knowledge Discovery and Data Mining (2026)"
+  },
+  "studies": [
+    {
+      "id": "deployment",
+      "title": "30-day physical-activity messaging deployment",
+      "type": "empirical",
+      "description": "A within-person micro-randomized deployment comparing five daily message-delivery models."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-abstract",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 1
+      },
+      "sourceSha256": "94f28371d771cdc3cb8d526d105a0d122c7644e19f8faac4a7c4e39f0f479ec7"
+    },
+    {
+      "id": "ev-design",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 5
+      },
+      "note": "Rendered page checked.",
+      "sourceSha256": "94f28371d771cdc3cb8d526d105a0d122c7644e19f8faac4a7c4e39f0f479ec7"
+    },
+    {
+      "id": "ev-rq",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 2
+      },
+      "sourceSha256": "94f28371d771cdc3cb8d526d105a0d122c7644e19f8faac4a7c4e39f0f479ec7"
+    },
+    {
+      "id": "ev-models",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 3
+      },
+      "sourceSha256": "94f28371d771cdc3cb8d526d105a0d122c7644e19f8faac4a7c4e39f0f479ec7"
+    },
+    {
+      "id": "ev-procedure",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 5
+      },
+      "note": "Rendered page checked.",
+      "sourceSha256": "94f28371d771cdc3cb8d526d105a0d122c7644e19f8faac4a7c4e39f0f479ec7"
+    },
+    {
+      "id": "ev-materials",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 13
+      },
+      "sourceSha256": "94f28371d771cdc3cb8d526d105a0d122c7644e19f8faac4a7c4e39f0f479ec7"
+    },
+    {
+      "id": "ev-analysis",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 7
+      },
+      "sourceSha256": "94f28371d771cdc3cb8d526d105a0d122c7644e19f8faac4a7c4e39f0f479ec7"
+    },
+    {
+      "id": "ev-results",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 7
+      },
+      "sourceSha256": "94f28371d771cdc3cb8d526d105a0d122c7644e19f8faac4a7c4e39f0f479ec7"
+    },
+    {
+      "id": "ev-results-coef",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 7
+      },
+      "sourceSha256": "94f28371d771cdc3cb8d526d105a0d122c7644e19f8faac4a7c4e39f0f479ec7"
+    },
+    {
+      "id": "ev-limit",
+      "sourceId": "paper",
+      "path": "paper.pdf",
+      "locator": {
+        "page": 9
+      },
+      "sourceSha256": "94f28371d771cdc3cb8d526d105a0d122c7644e19f8faac4a7c4e39f0f479ec7"
+    },
+    {
+      "id": "ev-bandit-workflow",
+      "sourceId": "bandit-model-docx",
+      "path": "bandit-model-docx",
+      "locator": {
+        "pointer": "Survey Flow and participant blocks"
+      },
+      "note": "Researcher-supplied workflow export; SHA-256 e66cf3e21ebea734d9c2987dec613084b96318ab498b21ec7b64df26e51ed9f1."
+    },
+    {
+      "id": "ev-pre-questionnaire",
+      "sourceId": "pre-questionnaire-docx",
+      "path": "sources/Pre-Study_Questionnaire_for_LLMbandit_study.docx",
+      "locator": {
+        "pointer": "Survey Flow, Informed Consent, and BREQ3 blocks"
+      },
+      "note": "Researcher-supplied pre-study questionnaire; SHA-256 fbf792db851e5c6401ef43164d4647b8ba0975d6a340fa85888ce461d63b077e."
+    },
+    {
+      "id": "ev-post-questionnaire",
+      "sourceId": "post-questionnaire-docx",
+      "path": "sources/Post-Study_Questionnaire_forBanditLLM_study.docx",
+      "locator": {
+        "pointer": "Survey Flow, Introduction, and BREQ3 blocks"
+      },
+      "note": "Researcher-supplied post-study questionnaire; SHA-256 e7e0c28ac9fb0c38b534ff69b3cb32a233076657a47256c641827d493801996f."
+    },
+    {
+      "id": "ev-researcher-implementation",
+      "sourceId": "researcher-implementation",
+      "path": "sources/researcher-implementation-notes.md",
+      "locator": {
+        "pointer": "Implementation overview"
+      },
+      "note": "Researcher-supplied implementation material transcribed in sources/researcher-implementation-notes.md."
+    }
+  ],
+  "nodes": [
+    {
+      "id": "background",
+      "kind": "background",
+      "title": "Motivation for the hybrid intervention",
+      "summary": "The paper positions the work as separating intervention-type selection from language generation in a physical-activity JITAI.",
+      "studyIds": [
+        "deployment"
+      ],
+      "fields": [
+        {
+          "id": "motivation",
+          "label": "Research motivation",
+          "value": "Evaluate whether a contextual-bandit and LLM combination can personalize daily physical-activity messaging while preserving an interpretable assignment rule.",
+          "origin": "reported",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-abstract"
+          ]
+        }
+      ],
+      "evidenceIds": [
+        "ev-abstract"
+      ]
+    },
+    {
+      "id": "hypothesis",
+      "kind": "hypothesis",
+      "title": "Research questions and expectation",
+      "studyIds": [
+        "deployment"
+      ],
+      "fields": [
+        {
+          "id": "research_questions",
+          "label": "Research questions",
+          "value": "RQ1 compares message acceptance across assignment strategies; RQ2 examines how daily evaluations relate to longer-term motivation change.",
+          "origin": "reported",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-rq"
+          ]
+        },
+        {
+          "id": "acceptance_expectation",
+          "label": "Acceptance expectation",
+          "value": null,
+          "origin": "reported",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-analysis"
+          ],
+          "extensions": {
+            "getFromSource": {
+              "reason": "redistribution-unverified",
+              "sources": [
+                {
+                  "url": null,
+                  "sha256": "94f28371d771cdc3cb8d526d105a0d122c7644e19f8faac4a7c4e39f0f479ec7"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "evidenceIds": [
+        "ev-rq",
+        "ev-analysis"
+      ]
+    },
+    {
+      "id": "design",
+      "kind": "design",
+      "title": "Micro-randomized longitudinal design",
+      "studyIds": [
+        "deployment"
+      ],
+      "fields": [
+        {
+          "id": "design_summary",
+          "label": "Design",
+          "value": "A 30-day study: pre-study evaluation on day 1, daily intervention and assessment on days 2-29, and post-study evaluation on day 30. Daily model assignment was micro-randomized independently.",
+          "origin": "reported",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-design",
+            "ev-procedure"
+          ]
+        }
+      ],
+      "evidenceIds": [
+        "ev-design",
+        "ev-procedure"
+      ]
+    },
+    {
+      "id": "participants",
+      "kind": "participants",
+      "title": "Participants and observed sample",
+      "studyIds": [
+        "deployment"
+      ],
+      "fields": [
+        {
+          "id": "sample",
+          "label": "Participant counts",
+          "value": "93 participants enrolled; 54 actively participated through the daily EMA. The reported message-level analysis includes 941 rated messages; the matched pre-post subset was 28.",
+          "origin": "reported",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-design",
+            "ev-results",
+            "ev-limit"
+          ]
+        }
+      ],
+      "evidenceIds": [
+        "ev-design",
+        "ev-results",
+        "ev-limit"
+      ]
+    },
+    {
+      "id": "material",
+      "kind": "material",
+      "title": "Messages and participant instruments",
+      "studyIds": [
+        "deployment"
+      ],
+      "fields": [
+        {
+          "id": "intervention_messages",
+          "label": "Message materials",
+          "value": null,
+          "origin": "reported",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-abstract",
+            "ev-materials"
+          ],
+          "extensions": {
+            "getFromSource": {
+              "reason": "redistribution-unverified",
+              "sources": [
+                {
+                  "url": null,
+                  "sha256": "94f28371d771cdc3cb8d526d105a0d122c7644e19f8faac4a7c4e39f0f479ec7"
+                },
+                {
+                  "url": null,
+                  "sha256": "94f28371d771cdc3cb8d526d105a0d122c7644e19f8faac4a7c4e39f0f479ec7"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "complete_instruments",
+          "label": "Complete participant instruments",
+          "value": "The supplied pre-study questionnaire includes informed consent, baseline BREQ-3, personality, physical-activity, exercise-time, automation-trust, and demographic materials. The supplied post-study questionnaire includes message-evaluation and preference materials plus post-study BREQ-3.",
+          "origin": "reported",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-pre-questionnaire",
+            "ev-post-questionnaire"
+          ],
+          "extensions": {
+            "gapReason": "source_unavailable"
+          }
+        },
+        {
+          "id": "daily-workflow-material",
+          "label": "Daily workflow material received",
+          "value": null,
+          "origin": "reported",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-bandit-workflow"
+          ],
+          "extensions": {
+            "getFromSource": {
+              "reason": "redistribution-unverified",
+              "sources": [
+                {
+                  "url": null,
+                  "sha256": null
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "automation-measure-match",
+          "label": "Baseline automation measure correspondence",
+          "value": "The Trust in Automation section in the supplied pre-study questionnaire is the PAICE measure described in the paper.",
+          "origin": "researcher",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-design",
+            "ev-pre-questionnaire"
+          ]
+        }
+      ],
+      "evidenceIds": [
+        "ev-abstract",
+        "ev-materials",
+        "ev-design",
+        "ev-bandit-workflow",
+        "ev-pre-questionnaire",
+        "ev-post-questionnaire"
+      ]
+    },
+    {
+      "id": "procedure",
+      "kind": "procedure",
+      "title": "Participant procedure",
+      "studyIds": [
+        "deployment"
+      ],
+      "fields": [
+        {
+          "id": "daily_sequence",
+          "label": "Daily sequence",
+          "value": "Participants completed a brief daily EMA, received a model-assigned motivational message at their preferred time, reported message acceptance and momentary motivation, and could complete an optional qualitative feedback survey.",
+          "origin": "reported",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-design",
+            "ev-procedure"
+          ]
+        },
+        {
+          "id": "daily-workflow-source",
+          "label": "Daily workflow source",
+          "value": "The supplied survey export shows a check-in followed by a written self-reflection, a message screen, reward collection, and participant evaluation; its fixed-message branches are selected from an embedded activity value.",
+          "origin": "reported",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-bandit-workflow"
+          ]
+        },
+        {
+          "id": "prepost-workflow-source",
+          "label": "Pre-study and post-study workflow sources",
+          "value": "The supplied pre-study export begins with consent and baseline instruments; the supplied post-study export includes message-experience questions and BREQ-3.",
+          "origin": "reported",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-pre-questionnaire",
+            "ev-post-questionnaire"
+          ]
+        },
+        {
+          "id": "implementation-details",
+          "label": "LLM-only and cMAB implementation details",
+          "value": "The LLM-only path uses GPT-4 Turbo with temperature 0.7, a 512-token limit, JSON output, and fixed-message fallbacks. The cMAB path uses posterior sampling over 20 features, with a Bayesian update after two new rewarded records; its initial coefficients were stated as Normal(0,1).",
+          "origin": "researcher",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-researcher-implementation"
+          ]
+        },
+        {
+          "id": "tracing-and-hybrid-details",
+          "label": "Tracing and hybrid implementation details",
+          "value": null,
+          "origin": "researcher",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-researcher-implementation"
+          ],
+          "extensions": {
+            "getFromSource": {
+              "reason": "redistribution-unverified",
+              "sources": [
+                {
+                  "url": null,
+                  "sha256": null
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "model-integration-match",
+          "label": "Model integration material correspondence",
+          "value": null,
+          "origin": "researcher",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-researcher-implementation"
+          ],
+          "extensions": {
+            "getFromSource": {
+              "reason": "redistribution-unverified",
+              "sources": [
+                {
+                  "url": null,
+                  "sha256": null
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "evidenceIds": [
+        "ev-design",
+        "ev-procedure",
+        "ev-bandit-workflow",
+        "ev-pre-questionnaire",
+        "ev-post-questionnaire",
+        "ev-researcher-implementation"
+      ]
+    },
+    {
+      "id": "variable",
+      "kind": "variable",
+      "title": "Measures and model inputs",
+      "studyIds": [
+        "deployment"
+      ],
+      "fields": [
+        {
+          "id": "measures",
+          "label": "Measures",
+          "value": "The daily EMA captured mood, stress, self-efficacy, social influence, regulatory focus, and a written narrative. Message acceptance was the reward and momentary motivation was also collected.",
+          "origin": "reported",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-design"
+          ]
+        }
+      ],
+      "evidenceIds": [
+        "ev-design"
+      ]
+    },
+    {
+      "id": "analysis",
+      "kind": "analysis",
+      "title": "Reported analyses",
+      "studyIds": [
+        "deployment"
+      ],
+      "fields": [
+        {
+          "id": "acceptance_model",
+          "label": "Acceptance analysis",
+          "value": "A linear mixed-effects model predicted message acceptance from delivery model, intervention type, contextual features, interactions, confounders, and participant random intercepts.",
+          "origin": "reported",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-analysis"
+          ]
+        },
+        {
+          "id": "prepost_analysis",
+          "label": "Pre-post analysis",
+          "value": "The paper reports exploratory item-level pre-post BREQ-3 comparisons for the matched subset, with Benjamini-Hochberg adjusted p-values.",
+          "origin": "reported",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-limit"
+          ]
+        }
+      ],
+      "evidenceIds": [
+        "ev-analysis",
+        "ev-limit"
+      ]
+    },
+    {
+      "id": "result",
+      "kind": "result",
+      "title": "Reported human results",
+      "studyIds": [
+        "deployment"
+      ],
+      "fields": [
+        {
+          "id": "acceptance_results",
+          "label": "Message acceptance results",
+          "value": null,
+          "origin": "reported",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-results",
+            "ev-results-coef"
+          ],
+          "extensions": {
+            "getFromSource": {
+              "reason": "redistribution-unverified",
+              "sources": [
+                {
+                  "url": null,
+                  "sha256": "94f28371d771cdc3cb8d526d105a0d122c7644e19f8faac4a7c4e39f0f479ec7"
+                },
+                {
+                  "url": null,
+                  "sha256": "94f28371d771cdc3cb8d526d105a0d122c7644e19f8faac4a7c4e39f0f479ec7"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "motivation_results",
+          "label": "Motivation results",
+          "value": "Estimated pre-post motivation changes were mixed and often small; the authors describe the analysis as underpowered and exploratory.",
+          "origin": "reported",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-limit"
+          ]
+        }
+      ],
+      "evidenceIds": [
+        "ev-results",
+        "ev-results-coef",
+        "ev-limit"
+      ],
+      "extensions": {
+        "effectRefs": [
+          "blocked-acceptance",
+          "blocked-prepost"
+        ]
+      }
+    },
+    {
+      "id": "finding",
+      "kind": "finding",
+      "title": "Authors' interpretation",
+      "studyIds": [
+        "deployment"
+      ],
+      "fields": [
+        {
+          "id": "main_conclusion",
+          "label": "Main conclusion",
+          "value": null,
+          "origin": "reported",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-results-coef"
+          ],
+          "extensions": {
+            "getFromSource": {
+              "reason": "redistribution-unverified",
+              "sources": [
+                {
+                  "url": null,
+                  "sha256": "94f28371d771cdc3cb8d526d105a0d122c7644e19f8faac4a7c4e39f0f479ec7"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "evidenceIds": [
+        "ev-results-coef"
+      ]
+    },
+    {
+      "id": "limitation",
+      "kind": "limitation",
+      "title": "Reported limitations",
+      "studyIds": [
+        "deployment"
+      ],
+      "fields": [
+        {
+          "id": "motivation_sensitivity",
+          "label": "Motivation measurement limitation",
+          "value": "The authors state that BREQ-3 may be insensitive to change over 30 days and that coincident high stress may have added noise to post-study responses.",
+          "origin": "reported",
+          "state": "confirmed",
+          "evidenceIds": [
+            "ev-limit"
+          ]
+        }
+      ],
+      "evidenceIds": [
+        "ev-limit"
+      ]
+    }
+  ],
+  "steps": [],
+  "relations": [],
+  "issues": [
+    {
+      "id": "missing-instruments",
+      "title": "Baseline automation measure confirmed",
+      "severity": "check",
+      "reason": "The researcher confirmed against the source that the Trust in Automation section in the supplied pre-study questionnaire is the PAICE measure described in the paper.",
+      "impact": "No arm is blocked and no further interpretation check is needed for this measure.",
+      "suggestedAction": "No action required.",
+      "studyId": "deployment",
+      "nodeId": "material",
+      "fieldId": "automation-measure-match",
+      "evidenceIds": [
+        "ev-design",
+        "ev-pre-questionnaire"
+      ]
+    },
+    {
+      "id": "missing-delivery-setup",
+      "title": "Model integration materials confirmed",
+      "severity": "check",
+      "reason": "The researcher reviewed the supplied implementation material and confirmed that it accurately represents the deployed model mechanisms.",
+      "impact": "No arm is blocked by model-integration material. The participant flow and analysis remain to be assembled before simulation.",
+      "suggestedAction": "No material action required.",
+      "studyId": "deployment",
+      "nodeId": "procedure",
+      "evidenceIds": [
+        "ev-researcher-implementation"
+      ],
+      "fieldId": "model-integration-match"
+    }
+  ],
+  "extensions": {
+    "scholarly": {
+      "profile": "scholarly-v1",
+      "status": "draft",
+      "studyArms": {
+        "deployment": [
+          "rct",
+          "cmab",
+          "llm_only",
+          "llm_tracing",
+          "cmab_llm"
+        ]
+      }
+    },
+    "communityExport": {
+      "scope": "program-only",
+      "sources": [],
+      "withheldEvidenceQuotes": {
+        "ids": [
+          "ev-abstract",
+          "ev-design",
+          "ev-rq",
+          "ev-models",
+          "ev-procedure",
+          "ev-materials",
+          "ev-analysis",
+          "ev-results",
+          "ev-results-coef",
+          "ev-limit",
+          "ev-bandit-workflow",
+          "ev-pre-questionnaire",
+          "ev-post-questionnaire",
+          "ev-researcher-implementation"
+        ],
+        "reason": "redistribution-unverified"
+      }
+    }
+  }
+}
